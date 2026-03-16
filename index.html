@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Convite Especial</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial;
+    text-align:center;
+    background:linear-gradient(#ff0000,#ffffff);
+}
+
+.container{
+    margin-top:80px;
+}
+
+.pokebola{
+    width:120px;
+    height:120px;
+    background:linear-gradient(red 50%, white 50%);
+    border-radius:50%;
+    border:6px solid black;
+    margin:auto;
+    position:relative;
+}
+
+.linha{
+    width:100%;
+    height:6px;
+    background:black;
+    position:absolute;
+    top:50%;
+}
+
+.botao{
+    width:30px;
+    height:30px;
+    background:white;
+    border-radius:50%;
+    border:6px solid black;
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    width:350px;
+    margin:40px auto;
+    box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+button{
+    padding:15px 25px;
+    font-size:18px;
+    border:none;
+    border-radius:10px;
+    background:#ffcc00;
+    cursor:pointer;
+}
+
+button:hover{
+    transform:scale(1.1);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="pokebola">
+<div class="linha"></div>
+<div class="botao"></div>
+</div>
+
+<div class="card">
+
+<h1>Treinador!</h1>
+
+<p>Assim como todo treinador precisa de um parceiro forte...</p>
+
+<p>Eu preciso de alguém especial nessa jornada final.</p>
+
+<h2>Você aceita ser meu padrinho do terceirão?</h2>
+
+<button onclick="aceitar()">
+Aceitar missão
+</button>
+
+</div>
+
+</div>
+
+<script>
+
+function aceitar(){
+    alert("Missão aceita! 🔴⚪");
+}
+
+</script>
+
+</body>
+</html>
